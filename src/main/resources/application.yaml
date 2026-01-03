@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: todosapi
+  jackson:
+    use-jackson2-defaults: true
+    serialization:
+      indent-output: true
